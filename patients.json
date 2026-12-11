@@ -13,8 +13,108 @@
           "preferredLanguage": "Thai"
         },
         "observations": [
-          { "code": "HR", "value": 118, "unit": "bpm" },
-          { "code": "TEMP", "value": 39.1, "unit": "°C" }
+          {
+            "code": "HR",
+            "value": 118,
+            "unit": "bpm"
+          },
+          {
+            "code": "TEMP",
+            "value": 39.1,
+            "unit": "°C"
+          }
+        ]
+      },
+      {
+        "id": "P-102",
+        "status": "stable",
+        "name": "Daniel Kim",
+        "ward": "General",
+        "condition": "Mild pneumonia",
+        "contact": {
+          "phone": "555-0187",
+          "preferredLanguage": "English"
+        },
+        "observations": [
+          {
+            "code": "HR",
+            "value": 82,
+            "unit": "bpm"
+          },
+          {
+            "code": "TEMP",
+            "value": 37.2,
+            "unit": "°C"
+          }
+        ]
+      },
+      {
+        "id": "P-103",
+        "status": "critical",
+        "name": "Maya Chen",
+        "ward": "ICU",
+        "condition": "Respiratory distress",
+        "contact": {
+          "phone": "555-0193",
+          "preferredLanguage": "Chinese"
+        },
+        "observations": [
+          {
+            "code": "HR",
+            "value": 124,
+            "unit": "bpm"
+          },
+          {
+            "code": "O2",
+            "value": 88,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "id": "P-104",
+        "status": "stable",
+        "name": "Somchai Prasert",
+        "ward": "General",
+        "condition": "Hypertension",
+        "contact": {
+          "phone": "555-0165",
+          "preferredLanguage": "Thai"
+        },
+        "observations": [
+          {
+            "code": "HR",
+            "value": 76,
+            "unit": "bpm"
+          },
+          {
+            "code": "BP",
+            "value": "138/88",
+            "unit": "mmHg"
+          }
+        ]
+      },
+      {
+        "id": "P-105",
+        "status": "monitoring",
+        "name": "Sarah Williams",
+        "ward": "Observation",
+        "condition": "Dehydration",
+        "contact": {
+          "phone": "555-0129",
+          "preferredLanguage": "English"
+        },
+        "observations": [
+          {
+            "code": "HR",
+            "value": 96,
+            "unit": "bpm"
+          },
+          {
+            "code": "TEMP",
+            "value": 37.8,
+            "unit": "°C"
+          }
         ]
       }
     ]
